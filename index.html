@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jogo da Cobrinha</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>🐍 Snake-Game</h1>
+  <div id="hud">
+    <p>Pontuação: <span id="score">0</span></p>
+  </div>
+
+  <canvas id="gameCanvas" width="400" height="400"></canvas>
+
+  <div id="controls">
+    <button id="restartBtn">🔄 Reiniciar</button>
+  </div>
+
+  <!-- 🔹 Controles de toque -->
+  <div id="touchControls">
+    <button class="touch-btn" id="btnUp">⬆️</button>
+    <div class="touch-row">
+      <button class="touch-btn" id="btnLeft">⬅️</button>
+      <button class="touch-btn" id="btnRight">➡️</button>
+    </div>
+    <button class="touch-btn" id="btnDown">⬇️</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
